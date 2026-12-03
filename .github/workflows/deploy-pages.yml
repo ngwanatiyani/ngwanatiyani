@@ -34,7 +34,7 @@ jobs:
           cp .github/pages/default.html _pages_source/_layouts/default.html
 
           cat > _pages_source/_config.yml <<EOF
-          title: D6 Food Bulk Portfolio
+          title: GitHub Portfolio - WIL Projects and Placements
           description: D6 Food Bulk project evidence and reflections
           markdown: kramdown
           url: "${{ steps.pages.outputs.origin }}"

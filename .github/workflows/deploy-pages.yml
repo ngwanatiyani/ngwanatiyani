@@ -29,13 +29,13 @@ jobs:
       - name: Prepare README site
         shell: bash
         run: |
-          mkdir -p _pages_source
+          mkdir -p _pages_source/_layouts
           cp -R assets _pages_source/assets
+          cp .github/pages/default.html _pages_source/_layouts/default.html
 
           cat > _pages_source/_config.yml <<EOF
           title: Entrepreneurial WIL GitHub Portfolio
           description: D6 Food Bulk project evidence and reflections
-          theme: minima
           markdown: kramdown
           url: "${{ steps.pages.outputs.origin }}"
           baseurl: "${{ steps.pages.outputs.base_path }}"

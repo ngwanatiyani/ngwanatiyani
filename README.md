@@ -42,7 +42,7 @@ Our team developed **D6 Food Bulk**, a platform designed to help NSFAS students 
 
 <p align="left"><sub>D6 Food Bulk homepage — affordable bulk groceries, student savings and residence delivery</sub></p>
 
-<p align="right"><strong>End of Section 1 · <a href="#top">⬆ Back to top</a></strong></p>
+<p align="left"><strong>End of Section 1 · <a href="#top">⬆ Back to top</a></strong></p>
 
 ---
 
@@ -56,7 +56,7 @@ Our team developed **D6 Food Bulk**, a platform designed to help NSFAS students 
 - **Module:** Project Presentation 3
 - **Module Code:** PRP372S
 
-<p align="right"><strong>End of Section 2 · <a href="#top">⬆ Back to top</a></strong></p>
+<p align="left"><strong>End of Section 2 · <a href="#top">⬆ Back to top</a></strong></p>
 
 ---
 
@@ -82,11 +82,8 @@ Our team developed **D6 Food Bulk**, a platform designed to help NSFAS students 
 - <img src="assets/icons/technology/vercel.svg" width="24" height="24" alt="Vercel logo"> **Vercel** — Deploys and serves the React frontend.
 - <img src="assets/icons/technology/render.svg" width="24" height="24" alt="Render logo"> **Render** — Hosts and deploys the backend application services.
 
-<sub>Technology logos sourced from [Simple Icons](https://simpleicons.org/) and [Devicon](https://devicon.dev/).</sub>
 
-> The technology descriptions record the intended or documented role of each technology. They do not, on their own, prove that every service was deployed or that every feature was fully tested.
-
-<p align="right"><strong>End of Section 3 · <a href="#top">⬆ Back to top</a></strong></p>
+<p align="left"><strong>End of Section 3 · <a href="#top">⬆ Back to top</a></strong></p>
 
 ---
 
@@ -396,7 +393,7 @@ I contributed to clarifying the purpose and initial scope of the platform, with 
 
 The charter gave the team a common point of reference and made individual responsibilities easier to connect to the final product. It reduced uncertainty about our priorities and encouraged accountability. I learned that a team charter is useful only when its agreements guide daily communication, decision-making and quality throughout the project.
 
-<p align="right"><strong>End of Section 4 · <a href="#top">⬆ Back to top</a></strong></p>
+<p align="left"><strong>End of Section 4 · <a href="#top">⬆ Back to top</a></strong></p>
 
 ---
 
@@ -540,7 +537,7 @@ I used the **“As a student, I want … so that …”** format for every story
 
 The section now provides a clear record of four user needs, their task breakdowns, six interface screenshots and their related Trello cards. The evidence shows how the planned journeys are represented in the application interface, but it does not by itself prove that every feature passed functional or acceptance testing. I learnt that a strong user story should remain focused on the user's goal and should be supported by traceable tasks and appropriate evidence.
 
-<p align="right"><strong>End of Section 5 · <a href="#top">⬆ Back to top</a></strong></p>
+<p align="left"><strong>End of Section 5 · <a href="#top">⬆ Back to top</a></strong></p>
 
 ---
 
@@ -711,7 +708,7 @@ I organised my contribution around the dependency between the database and the f
 
 The Product Backlog evidence now connects my assigned contribution to the Trello records, a populated TiDB product query and two frontend price-filter views. This creates clear traceability from planned catalogue work to the available database and interface evidence. Loading-time measurements, formal acceptance-test results and a detailed bug report are not included, so I cannot use these screenshots alone to claim that every catalogue requirement passed testing. I learnt to link backlog items to objective evidence while distinguishing demonstrated progress from unverified outcomes.
 
-<p align="right"><strong>End of Section 6 · <a href="#top">⬆ Back to top</a></strong></p>
+<p align="left"><strong>End of Section 6 · <a href="#top">⬆ Back to top</a></strong></p>
 
 ---
 
@@ -890,7 +887,7 @@ I used the Trello sprint lists to keep my work linked to the relevant user story
 
 The Sprint Backlog now provides traceability across five sprints through 21 assigned task links, five representative Trello screenshots and related portfolio evidence. It shows how my responsibilities progressed from account registration through data integration, cart and bulk-order support, and payment work. The records demonstrate task assignment and available evidence, but they do not independently confirm that every feature passed end-to-end testing or met a formal Definition of Done. I learnt that sprint reporting must accurately reflect the board while clearly separating assigned work, shared work and verified results.
 
-<p align="right"><strong>End of Section 7 · <a href="#top">⬆ Back to top</a></strong></p>
+<p align="left"><strong>End of Section 7 · <a href="#top">⬆ Back to top</a></strong></p>
 
 ---
 
@@ -1338,7 +1335,7 @@ I recorded updating user stories on Trello on 13 July before the first reporting
 
 The four online logbooks and their original Word documents provide a traceable record from concept refinement and process mapping to initial frontend work and deployment research. They also identify improvements for future work, including smaller tasks, clearer owners and deadlines, earlier acceptance criteria, focused stand-ups and immediate taskboard updates. The records do not show a completed deployment or confirm the proposed pricing and delivery assumptions. I learnt that an Agile logbook is most useful when it records evidence, uncertainty and lessons honestly instead of only presenting positive progress.
 
-<p align="right"><strong>End of Section 8 · <a href="#top">⬆ Back to top</a></strong></p>
+<p align="left"><strong>End of Section 8 · <a href="#top">⬆ Back to top</a></strong></p>
 
 ---
 
@@ -1366,4 +1363,4 @@ This portfolio distinguishes documented activity from verified outcomes:
 - **Agile Logbook, 28–31 July 2026:** [Open in Microsoft Office for the web](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fngwanatiyani%2Fngwanatiyani%2Fmain%2Fassets%2Flogbooks%2F231266731_Tiyani_Ngwana_Agile_Logbook_28-31_July_2026.docx) · [Download DOCX](assets/logbooks/231266731_Tiyani_Ngwana_Agile_Logbook_28-31_July_2026.docx)
 - **Agile Logbook, 4–7 August 2026:** [Open in Microsoft Office for the web](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fngwanatiyani%2Fngwanatiyani%2Fmain%2Fassets%2Flogbooks%2F231266731_Tiyani_Ngwana_Agile_Logbook_04-07_August_2026.docx) · [Download DOCX](assets/logbooks/231266731_Tiyani_Ngwana_Agile_Logbook_04-07_August_2026.docx)
 
-<p align="right"><strong>End of Section 9 · <a href="#top">⬆ Back to top</a></strong></p>
+<p align="left"><strong>End of Section 9 · <a href="#top">⬆ Back to top</a></strong></p>

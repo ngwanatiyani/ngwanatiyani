@@ -1,7 +1,5 @@
 <a id="top"></a>
-# Entrepreneurial WIL GitHub Portfolio
-
-## D6 Food Bulk
+# D6 Food Bulk
 
 A portfolio of project evidence and reflections for **Project Presentation 3 (PRP372S)**.
 

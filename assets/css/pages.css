@@ -1,12 +1,11 @@
 :root {
-  --cream-page: #faf8f2;
-  --cream-light: #fdfaf3;
-  --cream-section: #f3ead7;
-  --cream-border: #ddcfb2;
-  --cream-accent: #c4aa72;
+  --section-cream: #f3ead7;
+  --section-border: #ddcfb2;
+  --section-accent: #c4aa72;
   --text: #302e29;
   --muted: #625f58;
-  --line: #dedbd4;
+  --line: #dedede;
+  --soft-gray: #f7f7f7;
   --white: #ffffff;
 }
 
@@ -21,7 +20,7 @@ html {
 body {
   margin: 0;
   color: var(--text);
-  background: var(--cream-page);
+  background: var(--white);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
   font-size: 15px;
   font-weight: 400;
@@ -31,13 +30,9 @@ body {
 
 .markdown-page {
   width: min(1080px, calc(100% - 32px));
-  margin: 24px auto 48px;
-  padding: 34px 38px 56px;
-  overflow: hidden;
+  margin: 0 auto;
+  padding: 40px 38px 64px;
   background: var(--white);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  box-shadow: 0 8px 28px rgba(48, 46, 41, 0.07);
   text-align: left;
 }
 
@@ -88,11 +83,7 @@ h6 {
 
 .markdown-page > h1 {
   margin: 0 0 14px;
-  padding: 18px 20px;
-  background: var(--cream-section);
-  border: 1px solid var(--cream-border);
-  border-left: 6px solid var(--cream-accent);
-  border-radius: 7px;
+  padding: 0;
   font-size: clamp(1.45rem, 2.5vw, 1.85rem);
   letter-spacing: -0.015em;
 }
@@ -110,10 +101,10 @@ h2[id="table-of-contents"] {
 
 h2[id="table-of-contents"] + ul {
   margin: 0 0 36px;
-  padding: 18px 22px 18px 40px;
-  background: var(--cream-light);
-  border: 1px solid var(--cream-border);
-  border-radius: 7px;
+  padding: 16px 20px 16px 38px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 6px;
   columns: 2 300px;
   column-gap: 36px;
 }
@@ -136,9 +127,9 @@ h2[id="evidence-limits-and-original-documents"] {
   margin: 48px 0 24px;
   padding: 15px 18px;
   color: #29261f;
-  background: var(--cream-section);
-  border: 1px solid var(--cream-border);
-  border-left: 6px solid var(--cream-accent);
+  background: var(--section-cream);
+  border: 1px solid var(--section-border);
+  border-left: 6px solid var(--section-accent);
   border-radius: 7px;
   font-size: 1.3rem;
   font-weight: 600;
@@ -169,8 +160,8 @@ h6 {
 blockquote {
   margin: 14px 0 18px;
   padding: 10px 14px;
-  background: var(--cream-light);
-  border-left: 4px solid var(--cream-border);
+  background: var(--soft-gray);
+  border-left: 4px solid var(--line);
 }
 
 blockquote strong {
@@ -184,12 +175,12 @@ hr {
 }
 
 a {
-  color: #5c4a2e;
+  color: #4b4b4b;
   text-underline-offset: 2px;
 }
 
 a:hover {
-  color: #302e29;
+  color: #111111;
 }
 
 img {
@@ -220,7 +211,7 @@ td {
 }
 
 th {
-  background: var(--cream-light);
+  background: var(--soft-gray);
   font-weight: 600;
 }
 
@@ -234,7 +225,7 @@ details {
 
 summary {
   padding: 12px 14px;
-  background: var(--cream-light);
+  background: var(--soft-gray);
   cursor: pointer;
   font-weight: 600;
   text-align: left;
@@ -249,8 +240,8 @@ p:has(> strong > a[href="#top"]) {
   display: inline-block;
   margin: 22px 0 0;
   padding: 7px 10px;
-  background: var(--cream-light);
-  border: 1px solid var(--cream-border);
+  background: var(--white);
+  border: 1px solid var(--line);
   border-radius: 5px;
   font-size: 0.86rem;
 }
@@ -262,9 +253,7 @@ p:has(> strong > a[href="#top"]) {
 
   .markdown-page {
     width: min(100% - 16px, 1080px);
-    margin-top: 8px;
-    padding: 20px 14px 42px;
-    border-radius: 7px;
+    padding: 24px 14px 48px;
   }
 
   h2[id="table-of-contents"] + ul {

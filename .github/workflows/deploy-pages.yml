@@ -29,9 +29,8 @@ jobs:
       - name: Prepare README site
         shell: bash
         run: |
-          mkdir -p _pages_source/_layouts
+          mkdir -p _pages_source
           cp -R assets _pages_source/assets
-          cp .github/pages/default.html _pages_source/_layouts/default.html
 
           cat > _pages_source/_config.yml <<EOF
           title: Entrepreneurial WIL GitHub Portfolio
@@ -45,7 +44,7 @@ jobs:
           EOF
 
           {
-            printf '%s\n' '---' 'layout: default' '---'
+            printf '%s\n' '---' '---'
             cat README.md
           } > _pages_source/index.md
 

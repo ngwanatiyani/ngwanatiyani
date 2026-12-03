@@ -1,0 +1,72 @@
+name: Deploy portfolio to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Configure GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      - name: Prepare README site
+        shell: bash
+        run: |
+          mkdir -p _pages_source
+          cp -R assets _pages_source/assets
+
+          cat > _pages_source/_config.yml <<EOF
+          title: Entrepreneurial WIL GitHub Portfolio
+          description: D6 Food Bulk project evidence and reflections
+          theme: minima
+          markdown: kramdown
+          url: "${{ steps.pages.outputs.origin }}"
+          baseurl: "${{ steps.pages.outputs.base_path }}"
+          kramdown:
+            input: GFM
+            parse_block_html: true
+          EOF
+
+          {
+            printf '%s\n' '---' 'layout: default' '---'
+            cat README.md
+          } > _pages_source/index.md
+
+      - name: Build portfolio site
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./_pages_source
+          destination: ./_site
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./_site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

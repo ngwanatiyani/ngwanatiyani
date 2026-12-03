@@ -1,3 +1,15 @@
+:root {
+  --cream-page: #faf8f2;
+  --cream-light: #fdfaf3;
+  --cream-section: #f3ead7;
+  --cream-border: #ddcfb2;
+  --cream-accent: #c4aa72;
+  --text: #302e29;
+  --muted: #625f58;
+  --line: #dedbd4;
+  --white: #ffffff;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -8,19 +20,24 @@ html {
 
 body {
   margin: 0;
-  color: #292929;
-  background: #ffffff;
+  color: var(--text);
+  background: var(--cream-page);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 400;
-  line-height: 1.65;
+  line-height: 1.6;
   text-align: left;
 }
 
 .markdown-page {
-  width: min(1120px, calc(100% - 32px));
-  margin: 0 auto;
-  padding: 40px 24px 64px;
+  width: min(1080px, calc(100% - 32px));
+  margin: 24px auto 48px;
+  padding: 34px 38px 56px;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 8px 28px rgba(48, 46, 41, 0.07);
   text-align: left;
 }
 
@@ -38,9 +55,23 @@ td {
   font-weight: 400;
 }
 
+p {
+  margin: 0 0 14px;
+}
+
+ul,
+ol {
+  margin: 8px 0 18px;
+  padding-left: 24px;
+}
+
+li + li {
+  margin-top: 4px;
+}
+
 strong,
 b {
-  font-weight: 600;
+  font-weight: 550;
 }
 
 h1,
@@ -49,15 +80,46 @@ h3,
 h4,
 h5,
 h6 {
-  color: #292929;
+  color: var(--text);
   font-weight: 600;
   line-height: 1.3;
   text-align: left;
 }
 
-h1 {
-  margin: 0 0 12px;
-  font-size: 2.15rem;
+.markdown-page > h1 {
+  margin: 0 0 14px;
+  padding: 18px 20px;
+  background: var(--cream-section);
+  border: 1px solid var(--cream-border);
+  border-left: 6px solid var(--cream-accent);
+  border-radius: 7px;
+  font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+  letter-spacing: -0.015em;
+}
+
+.markdown-page > h1 + p {
+  margin: 0 0 30px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+h2[id="table-of-contents"] {
+  margin: 0 0 10px;
+  font-size: 1.25rem;
+}
+
+h2[id="table-of-contents"] + ul {
+  margin: 0 0 36px;
+  padding: 18px 22px 18px 40px;
+  background: var(--cream-light);
+  border: 1px solid var(--cream-border);
+  border-radius: 7px;
+  columns: 2 300px;
+  column-gap: 36px;
+}
+
+h2[id="table-of-contents"] + ul > li {
+  break-inside: avoid;
 }
 
 h2[id="1-portfolio-overview"],
@@ -71,37 +133,44 @@ h2[id="agile-logbook"],
 h2[id="evidence-limits-and-original-documents"] {
   display: block;
   width: 100%;
-  margin: 56px 0 26px;
-  padding: 18px 22px;
+  margin: 48px 0 24px;
+  padding: 15px 18px;
   color: #29261f;
-  background: #f4ecd9;
-  border: 1px solid #ddcfb2;
-  border-left: 6px solid #c4aa72;
-  border-radius: 6px;
-  font-size: 1.55rem;
-  font-weight: 650;
-  letter-spacing: -0.01em;
+  background: var(--cream-section);
+  border: 1px solid var(--cream-border);
+  border-left: 6px solid var(--cream-accent);
+  border-radius: 7px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: -0.005em;
 }
 
 h3 {
-  margin: 34px 0 14px;
-  padding: 0;
-  font-size: 1.25rem;
+  margin: 30px 0 12px;
+  padding-bottom: 6px;
+  font-size: 1.08rem;
   font-weight: 600;
-  border: 0;
+  border-bottom: 1px solid var(--line);
 }
 
 h4 {
-  margin: 28px 0 10px;
-  font-size: 1.1rem;
+  margin: 24px 0 9px;
+  font-size: 1rem;
   font-weight: 600;
 }
 
 h5,
 h6 {
-  margin: 22px 0 8px;
-  font-size: 1rem;
+  margin: 20px 0 7px;
+  font-size: 0.93rem;
   font-weight: 600;
+}
+
+blockquote {
+  margin: 14px 0 18px;
+  padding: 10px 14px;
+  background: var(--cream-light);
+  border-left: 4px solid var(--cream-border);
 }
 
 blockquote strong {
@@ -109,9 +178,18 @@ blockquote strong {
 }
 
 hr {
-  margin: 48px 0 0;
+  margin: 42px 0 0;
   border: 0;
-  border-top: 1px solid #d8d8d8;
+  border-top: 1px solid var(--line);
+}
+
+a {
+  color: #5c4a2e;
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  color: #302e29;
 }
 
 img {
@@ -128,6 +206,7 @@ img[width="24"] {
 table {
   display: block;
   width: 100%;
+  margin: 14px 0 22px;
   overflow-x: auto;
   border-collapse: collapse;
 }
@@ -137,36 +216,59 @@ td {
   padding: 8px 10px;
   text-align: left;
   vertical-align: top;
-  border: 1px solid #d8d8d8;
+  border: 1px solid var(--line);
 }
 
 th {
+  background: var(--cream-light);
   font-weight: 600;
 }
 
 details {
-  margin: 20px 0;
-  padding: 12px 14px;
-  border: 1px solid #d8d8d8;
-  border-radius: 6px;
+  margin: 18px 0 24px;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 7px;
 }
 
 summary {
+  padding: 12px 14px;
+  background: var(--cream-light);
   cursor: pointer;
   font-weight: 600;
   text-align: left;
 }
 
-blockquote {
-  margin-left: 0;
-  padding-left: 16px;
-  border-left: 4px solid #d8d8d8;
+details > :not(summary) {
+  margin-right: 14px;
+  margin-left: 14px;
 }
 
-@media (max-width: 640px) {
+p:has(> strong > a[href="#top"]) {
+  display: inline-block;
+  margin: 22px 0 0;
+  padding: 7px 10px;
+  background: var(--cream-light);
+  border: 1px solid var(--cream-border);
+  border-radius: 5px;
+  font-size: 0.86rem;
+}
+
+@media (max-width: 720px) {
+  body {
+    font-size: 14px;
+  }
+
   .markdown-page {
-    width: min(100% - 16px, 1120px);
-    padding: 24px 12px 48px;
+    width: min(100% - 16px, 1080px);
+    margin-top: 8px;
+    padding: 20px 14px 42px;
+    border-radius: 7px;
+  }
+
+  h2[id="table-of-contents"] + ul {
+    columns: 1;
   }
 
   h2[id="1-portfolio-overview"],
@@ -178,9 +280,9 @@ blockquote {
   h2[id="sprint-backlog"],
   h2[id="agile-logbook"],
   h2[id="evidence-limits-and-original-documents"] {
-    margin-top: 42px;
-    padding: 14px 16px;
-    font-size: 1.3rem;
+    margin-top: 38px;
+    padding: 13px 14px;
+    font-size: 1.15rem;
   }
 }
 
